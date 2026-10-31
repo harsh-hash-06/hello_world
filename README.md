@@ -54,7 +54,7 @@ Hello_World/
 
 ## Application Functionality & Stages
 1. **Initial Setup (Stage 0)**: Project structure, Gradle config, and initial Git setup.
-2. **Text Change (Stage A)**: Clicking the "Change Text" button updates the TextView message to `"Welcome to MADT Lab #1!"`.
+2. **Text Change (Stage A)**: Clicking the "Change Text" button updates the TextView message to `"Welcome to the Web World!"`.
 3. **Text Color Change (Stage B)**: Clicking the "Change Text Color" button changes the TextView text color to red.
 4. **Background Color Change (Stage C - FT1Branch)**: Developed on `FT1Branch`, clicking the "Change Background" button changes the main layout background to light grey.
 5. **Merging (Stage D)**: `FT1Branch` merged into `main` via non-fast-forward merge.

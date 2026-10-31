@@ -26,7 +26,7 @@ class MainActivity : AppCompatActivity() {
         MainLayout = findViewById(R.id.main_layout)
 
         ChangeTextButton.setOnClickListener {
-            MainTextView.text = "Welcome to MADT Lab #1!"
+            MainTextView.text = "Welcome to the Web World!"
         }
 
         ChangeColorButton.setOnClickListener {
