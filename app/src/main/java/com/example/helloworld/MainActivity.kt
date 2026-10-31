@@ -19,6 +19,8 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
+        //Code for revert
+
         MainTextView = findViewById(R.id.main_text_view)
         ChangeTextButton = findViewById(R.id.change_text_button)
         ChangeColorButton = findViewById(R.id.change_color_button)
